@@ -91,8 +91,8 @@ typedef struct dg_prim {
     void *extra;                        // a rectangle or an offset, by kind
     char *packs[2];
     short n_verts;                      // points for a drawing function, in threes
-    short unknown_4a;
-    void *unknown_4c;                   // a pointer (snake_e1.c's spark angles) or 0
+    short unknown_4A;
+    void *unknown_4C;                   // a pointer (snake_e1.c's spark angles) or 0
     void (*draw)(struct dg_prim *prim, char *pack, int n); // own drawing, with flag 0x2000
 } dg_prim;
 
