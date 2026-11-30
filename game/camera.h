@@ -77,5 +77,6 @@ void camera_set_default_rot(SVECTOR *rot);
 void camera_set_default_len(int len);
 void *camera_start(void);
 void camera_reset(void);
+void camera_set_callback(int i, void (*func)(void));
 
 #endif
